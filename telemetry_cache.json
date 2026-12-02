@@ -1,20 +1,14 @@
 {
   "status": "active",
   "engine_version": "1.4.2",
-  "last_telemetry_flush": "2026-12-01T10:28:39.673579+00:00",
+  "last_telemetry_flush": "2026-12-02T10:21:49.123941+00:00",
   "metrics": {
-    "buffer_usage_percentage": 9.5,
-    "total_packets_buffered": 3646,
-    "active_stream_workers": 6,
-    "avg_latency_ms": 34.5
+    "buffer_usage_percentage": 78.3,
+    "total_packets_buffered": 1954,
+    "active_stream_workers": 8,
+    "avg_latency_ms": 5.6
   },
   "log_queue": [
-    {
-      "timestamp": "2026-11-04T17:50:04.436456+00:00",
-      "level": "INFO",
-      "component": "buffer_manager",
-      "message": "Buffered metrics packet, size: 393 bytes"
-    },
     {
       "timestamp": "2026-11-04T23:21:56.648844+00:00",
       "level": "INFO",
@@ -68,11 +62,17 @@
       "level": "WARN",
       "component": "stream_client",
       "message": "Ingestion gateway handshake latency: 867ms"
+    },
+    {
+      "timestamp": "2026-12-02T10:21:49.123977+00:00",
+      "level": "INFO",
+      "component": "stream_client",
+      "message": "Established secure stream handshake with endpoint"
     }
   ],
   "sync_window": {
     "cycle_id": 4157,
-    "commits_in_window": 1,
+    "commits_in_window": 2,
     "target_commits": 2,
     "window_size_days": 5
   }
