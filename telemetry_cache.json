@@ -1,20 +1,14 @@
 {
   "status": "active",
   "engine_version": "1.4.2",
-  "last_telemetry_flush": "2026-12-02T10:21:49.123941+00:00",
+  "last_telemetry_flush": "2026-12-05T21:45:59.545127+00:00",
   "metrics": {
-    "buffer_usage_percentage": 78.3,
-    "total_packets_buffered": 1954,
-    "active_stream_workers": 8,
-    "avg_latency_ms": 5.6
+    "buffer_usage_percentage": 88.9,
+    "total_packets_buffered": 2896,
+    "active_stream_workers": 2,
+    "avg_latency_ms": 21.5
   },
   "log_queue": [
-    {
-      "timestamp": "2026-11-04T23:21:56.648844+00:00",
-      "level": "INFO",
-      "component": "buffer_manager",
-      "message": "Buffered metrics packet, size: 146 bytes"
-    },
     {
       "timestamp": "2026-11-12T21:21:15.944063+00:00",
       "level": "INFO",
@@ -68,11 +62,17 @@
       "level": "INFO",
       "component": "stream_client",
       "message": "Established secure stream handshake with endpoint"
+    },
+    {
+      "timestamp": "2026-12-05T21:45:59.545176+00:00",
+      "level": "INFO",
+      "component": "buffer_manager",
+      "message": "Evicted 17 expired entries from memory heap"
     }
   ],
   "sync_window": {
-    "cycle_id": 4157,
-    "commits_in_window": 2,
+    "cycle_id": 4158,
+    "commits_in_window": 1,
     "target_commits": 2,
     "window_size_days": 5
   }
