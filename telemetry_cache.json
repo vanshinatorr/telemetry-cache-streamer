@@ -1,20 +1,14 @@
 {
   "status": "active",
   "engine_version": "1.4.2",
-  "last_telemetry_flush": "2026-12-09T03:24:52.058293+00:00",
+  "last_telemetry_flush": "2026-12-13T15:41:07.642546+00:00",
   "metrics": {
-    "buffer_usage_percentage": 75.4,
-    "total_packets_buffered": 3884,
-    "active_stream_workers": 5,
-    "avg_latency_ms": 11.8
+    "buffer_usage_percentage": 66.2,
+    "total_packets_buffered": 4547,
+    "active_stream_workers": 2,
+    "avg_latency_ms": 5.6
   },
   "log_queue": [
-    {
-      "timestamp": "2026-11-18T21:43:53.213763+00:00",
-      "level": "INFO",
-      "component": "stream_client",
-      "message": "Established secure stream handshake with endpoint"
-    },
     {
       "timestamp": "2026-11-19T02:57:48.650488+00:00",
       "level": "INFO",
@@ -68,11 +62,17 @@
       "level": "WARN",
       "component": "stream_client",
       "message": "Ingestion gateway handshake latency: 624ms"
+    },
+    {
+      "timestamp": "2026-12-13T15:41:07.642578+00:00",
+      "level": "INFO",
+      "component": "buffer_manager",
+      "message": "Evicted 12 expired entries from memory heap"
     }
   ],
   "sync_window": {
-    "cycle_id": 4159,
-    "commits_in_window": 2,
+    "cycle_id": 4160,
+    "commits_in_window": 1,
     "target_commits": 2,
     "window_size_days": 5
   }
