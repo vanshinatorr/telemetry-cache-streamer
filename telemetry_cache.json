@@ -1,20 +1,14 @@
 {
   "status": "active",
   "engine_version": "1.4.2",
-  "last_telemetry_flush": "2026-12-13T15:41:07.642546+00:00",
+  "last_telemetry_flush": "2026-12-14T06:09:36.981336+00:00",
   "metrics": {
-    "buffer_usage_percentage": 66.2,
-    "total_packets_buffered": 4547,
-    "active_stream_workers": 2,
-    "avg_latency_ms": 5.6
+    "buffer_usage_percentage": 76.2,
+    "total_packets_buffered": 4113,
+    "active_stream_workers": 8,
+    "avg_latency_ms": 6.9
   },
   "log_queue": [
-    {
-      "timestamp": "2026-11-19T02:57:48.650488+00:00",
-      "level": "INFO",
-      "component": "buffer_manager",
-      "message": "Buffered metrics packet, size: 375 bytes"
-    },
     {
       "timestamp": "2026-11-23T19:56:23.979593+00:00",
       "level": "INFO",
@@ -68,11 +62,17 @@
       "level": "INFO",
       "component": "buffer_manager",
       "message": "Evicted 12 expired entries from memory heap"
+    },
+    {
+      "timestamp": "2026-12-14T06:09:36.981361+00:00",
+      "level": "INFO",
+      "component": "stream_client",
+      "message": "Successfully dispatched queued packets payload"
     }
   ],
   "sync_window": {
     "cycle_id": 4160,
-    "commits_in_window": 1,
+    "commits_in_window": 2,
     "target_commits": 2,
     "window_size_days": 5
   }
