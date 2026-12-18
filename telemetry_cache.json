@@ -1,20 +1,14 @@
 {
   "status": "active",
   "engine_version": "1.4.2",
-  "last_telemetry_flush": "2026-12-14T06:09:36.981336+00:00",
+  "last_telemetry_flush": "2026-12-18T18:41:17.384404+00:00",
   "metrics": {
-    "buffer_usage_percentage": 76.2,
-    "total_packets_buffered": 4113,
+    "buffer_usage_percentage": 58.2,
+    "total_packets_buffered": 1991,
     "active_stream_workers": 8,
-    "avg_latency_ms": 6.9
+    "avg_latency_ms": 16.5
   },
   "log_queue": [
-    {
-      "timestamp": "2026-11-23T19:56:23.979593+00:00",
-      "level": "INFO",
-      "component": "buffer_manager",
-      "message": "Evicted 15 expired entries from memory heap"
-    },
     {
       "timestamp": "2026-11-26T13:46:27.219635+00:00",
       "level": "INFO",
@@ -68,11 +62,17 @@
       "level": "INFO",
       "component": "stream_client",
       "message": "Successfully dispatched queued packets payload"
+    },
+    {
+      "timestamp": "2026-12-18T18:41:17.384432+00:00",
+      "level": "DEBUG",
+      "component": "telemetry_core",
+      "message": "Polled kernel statistics database"
     }
   ],
   "sync_window": {
-    "cycle_id": 4160,
-    "commits_in_window": 2,
+    "cycle_id": 4161,
+    "commits_in_window": 1,
     "target_commits": 2,
     "window_size_days": 5
   }
