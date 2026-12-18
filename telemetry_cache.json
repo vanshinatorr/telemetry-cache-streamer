@@ -1,20 +1,14 @@
 {
   "status": "active",
   "engine_version": "1.4.2",
-  "last_telemetry_flush": "2026-12-18T18:41:17.384404+00:00",
+  "last_telemetry_flush": "2026-12-18T23:25:18.663034+00:00",
   "metrics": {
-    "buffer_usage_percentage": 58.2,
-    "total_packets_buffered": 1991,
-    "active_stream_workers": 8,
-    "avg_latency_ms": 16.5
+    "buffer_usage_percentage": 36.7,
+    "total_packets_buffered": 509,
+    "active_stream_workers": 4,
+    "avg_latency_ms": 12.6
   },
   "log_queue": [
-    {
-      "timestamp": "2026-11-26T13:46:27.219635+00:00",
-      "level": "INFO",
-      "component": "stream_client",
-      "message": "Established secure stream handshake with endpoint"
-    },
     {
       "timestamp": "2026-12-01T10:28:39.673620+00:00",
       "level": "WARN",
@@ -68,11 +62,17 @@
       "level": "DEBUG",
       "component": "telemetry_core",
       "message": "Polled kernel statistics database"
+    },
+    {
+      "timestamp": "2026-12-18T23:25:18.663056+00:00",
+      "level": "INFO",
+      "component": "buffer_manager",
+      "message": "Buffered metrics packet, size: 447 bytes"
     }
   ],
   "sync_window": {
     "cycle_id": 4161,
-    "commits_in_window": 1,
+    "commits_in_window": 2,
     "target_commits": 2,
     "window_size_days": 5
   }
