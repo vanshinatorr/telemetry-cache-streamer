@@ -1,20 +1,14 @@
 {
   "status": "active",
   "engine_version": "1.4.2",
-  "last_telemetry_flush": "2026-12-18T23:25:18.663034+00:00",
+  "last_telemetry_flush": "2026-12-23T22:39:47.965552+00:00",
   "metrics": {
-    "buffer_usage_percentage": 36.7,
-    "total_packets_buffered": 509,
-    "active_stream_workers": 4,
-    "avg_latency_ms": 12.6
+    "buffer_usage_percentage": 34.7,
+    "total_packets_buffered": 2308,
+    "active_stream_workers": 7,
+    "avg_latency_ms": 32.0
   },
   "log_queue": [
-    {
-      "timestamp": "2026-12-01T10:28:39.673620+00:00",
-      "level": "WARN",
-      "component": "stream_client",
-      "message": "Ingestion gateway handshake latency: 867ms"
-    },
     {
       "timestamp": "2026-12-02T10:21:49.123977+00:00",
       "level": "INFO",
@@ -68,11 +62,17 @@
       "level": "INFO",
       "component": "buffer_manager",
       "message": "Buffered metrics packet, size: 447 bytes"
+    },
+    {
+      "timestamp": "2026-12-23T22:39:47.965587+00:00",
+      "level": "INFO",
+      "component": "buffer_manager",
+      "message": "Evicted 27 expired entries from memory heap"
     }
   ],
   "sync_window": {
-    "cycle_id": 4161,
-    "commits_in_window": 2,
+    "cycle_id": 4162,
+    "commits_in_window": 1,
     "target_commits": 2,
     "window_size_days": 5
   }
